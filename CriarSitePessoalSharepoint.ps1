@@ -1,6 +1,8 @@
-\\Quando o usuário é criado, mas o onedrive não
-\\Significa que o site pessoal não foi criado no processo
-\\Você vai precisar do powershell 5.1 e do script abaixo
+# Quando o usuário é criado, mas o onedrive não
+# Significa que o site pessoal não foi criado no processo
+# Você vai precisar do powershell 5.1 e do script abaixo
+
+Install-Module -Name Microsoft.Online.SharePoint.PowerShell -Scope CurrentUser
 
 Connect-SPOService `
     -Url https://EMPRESA-admin.sharepoint.com `
